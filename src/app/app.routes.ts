@@ -1,10 +1,10 @@
 import { Routes } from '@angular/router';
-import { KnowusComponent } from './components/knowus/knowus';
+import { HomeComponent } from './components/home/home';
 import { MarketplaceComponent } from './components/marketplace/marketplace';
+import { KnowusComponent } from './components/knowus/knowus';
 
 export const routes: Routes = [
-    { path: '', redirectTo: 'marketplace', pathMatch: 'full' },
-    { path: 'knowus', component: KnowusComponent },
-    { path: 'marketplace', component: MarketplaceComponent },
-    //{path: 'Componente3', component: Componente3} ..demas componentes
+  { path: '', component: HomeComponent },
+  { path: 'marketplace', component: MarketplaceComponent },
+  { path: 'knowus', component: KnowusComponent }
 ];
