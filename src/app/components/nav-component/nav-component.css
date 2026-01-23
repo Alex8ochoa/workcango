@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.menu-btn {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu-btn:hover {
+  background-color: #f5f7fa;
+}
+
+.active-button {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
