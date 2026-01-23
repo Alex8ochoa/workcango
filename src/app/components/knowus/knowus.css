@@ -46,3 +46,25 @@
     padding: 20px;
     border-radius: 12px;
 }
+
+/* BLOQUES VISUALES */
+.knowus-block {
+  background-color: #f5f7fa;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* SEPARACIÓN ENTRE BLOQUES */
+.knowus-block + .knowus-block {
+  margin-top: 20px;
+}
+
+/* TÍTULOS MÁS VISIBLES */
+.knowus h1 {
+  margin-bottom: 16px;
+}
+
+.knowus-block h2 {
+  margin-bottom: 12px;
+}
