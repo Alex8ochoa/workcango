@@ -74,3 +74,38 @@
   margin: 0 auto;
   padding: 20px;
 }
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.hero .subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 60px 40px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero .subtitle {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .knowus-block {
+    padding: 32px;
+  }
+}
