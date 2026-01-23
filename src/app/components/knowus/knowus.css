@@ -1,90 +1,42 @@
-/* 1. Reset básico: evita problemas raros en mobile */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* 2. Fuente y color base */
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #ffffff;
-  color: #222;
-}
-
-/* 3. Contenedor general */
-.container {
-  width: 100%;
-  padding: 16px;
-}
-
-/* 4. Secciones (mobile first) */
-section {
+/* CONTENEDOR PRINCIPAL */
+.knowus {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-/* 5. Títulos */
-h1 {
+/* SUBTÍTULO */
+.subtitle {
+  font-size: 16px;
+  text-align: center;
+  color: #555;
+}
+
+/* BLOQUES */
+.knowus-block {
+  margin-top: 24px;
+  text-align: center;
+}
+
+/* TÍTULOS */
+.knowus h1 {
   font-size: 24px;
+  text-align: center;
 }
 
-h2 {
+.knowus-block h2 {
   font-size: 20px;
+  margin-bottom: 8px;
 }
 
-/* 6. Texto */
-p {
+/* TEXTO */
+.knowus p {
   font-size: 16px;
   line-height: 1.5;
 }
 
-/* 7. Imágenes responsive */
-img {
+/* IMAGEN */
+.knowus img {
   width: 100%;
-  height: auto;
   border-radius: 8px;
-}
-
-/* 8. Botones */
-button {
-  padding: 12px;
-  font-size: 16px;
-  background-color: #1d4ed8;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-/* 9. Menú mobile */
-.navbar {
-  width: 100%;
-  padding: 12px 16px;
-  background-color: #f5f5f5;
-}
-
-.nav-links {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-/* 10. Responsive para pantallas grandes */
-@media (min-width: 768px) {
-  .container {
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .nav-links {
-    flex-direction: row;
-    justify-content: space-between;
-  }
-
-  section {
-    flex-direction: row;
-    align-items: center;
-  }
 }
